@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently pursing MCA finals<br>Student of United University<br>I'm currently learning
+I'm currently in MCA finals<br>Student of United University<br>I'm currently learning
 
 
 ## 🌐 Socials:
